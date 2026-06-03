@@ -1,0 +1,5 @@
+la ruta recibe un mensaje y constestar el mensaje en un archivo json
+
+El POST en una aplicación comunitaria sirve para recibir datos de 
+quienes integran una comunidad como por ejemplo: peticiones, quejas, 
+recomendaciones, etc. 

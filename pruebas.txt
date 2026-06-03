@@ -1,0 +1,3 @@
+Durante el ejercicio de prueba, en la ruta / aparecieron las palabras
+"servidor activo", en la ruta /saludo, aparecieron "hola
+comunidad", por último, en la ruta /mensaje/juan "hola juan".n
